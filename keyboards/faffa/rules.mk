@@ -1,0 +1,6 @@
+MCU = STM32F072
+BOOTLOADER = stm32-dfu
+
+DIRECT_PINS = yes
+
+ENCODER_ENABLE = yes
