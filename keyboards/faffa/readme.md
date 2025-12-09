@@ -4,7 +4,7 @@
 
 *A short description of the keyboard/project*
 
-* Keyboard Maintainer: [razvan pop](https://github.com/faffa)
+* Keyboard Maintainer: [Razvan Pop](https://github.com/Faffina)
 * Hardware Supported: *The PCBs, controllers supported*
 * Hardware Availability: *Links to where you can find this hardware*
 
